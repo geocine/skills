@@ -28,6 +28,7 @@ npx -y @geocine/skills skill-judge --project
 | `cursor-history-traversal` | Traverse Cursor chat history from local SQLite databases and export folder-scoped timeline JSON. |
 | `decision-models` | Explain and apply decision models: TypeSafe System One (Jev), classifiers, encoders, and constrained decoding. |
 | `grok-history-traversal` | Traverse Grok CLI session JSONL history and export folder-scoped timeline JSON. |
+| `guideme` | Read-only senior engineering mentor for building from scratch, systems design, algorithms, code review, and codebase onboarding. |
 | `jira-cookie-automation` | Automate Jira through cookie-backed REST, bootstrapping the cookie from a Chrome DevTools MCP session. |
 | `mcp-switch` | Turn gated MCP servers (such as Blender or Cascadeur) on or off per project, or list which are on. |
 | `muse-windows-installer` | Install and update Meta Muse on Windows through Git Bash with a Windows-safe launcher fallback. |
